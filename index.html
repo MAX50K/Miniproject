@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+        integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <form class="search-form" id="search-form">
+            <input class="search-input" type="text" name="query" autocomplete="off" placeholder="Search images..." />
+        </form>
+        <ul class="gallery">
+        </ul>
+        
+        <button class="btn_loadMore" type="button">Load more</button>
+
+        <div class="backdrop close_model">
+            <div class="model">
+                <button class="close_btn" type="button">X</button>
+                <img class="model_img" src="" alt="">
+            </div>
+        </div>
+
+    </div>
+    <script type="module" src="./script.js"></script>
+</body>
+
+</html>
